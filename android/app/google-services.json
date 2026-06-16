@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "67702915353",
+    "project_id": "footballrecruitment",
+    "storage_bucket": "footballrecruitment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:67702915353:android:3e363200c08704e1dc4588",
+        "android_client_info": {
+          "package_name": "com.korajob.korajob_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoC4Opyc1haRj-aL6NKQYDk7CCHbsIusI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
